@@ -1,0 +1,15 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"C1";"C_0603_1608Metric";1;"10uF";;;
+2;"C2";"C_0603_1608Metric";1;"22uF";;;
+3;"C11, C13";"C_0603_1608Metric";2;"100nF";;;
+4;"C12";"C_0603_1608Metric";1;"100uF";;;
+5;"C14";"C_0603_1608Metric";1;"4.7nF";;;
+6;"D1, D2, D7, D8";"LED_0603_1608Metric";4;"LED";;;
+7;"F2";"Fuse_0603_1608Metric";1;"Fuse";;;
+8;"J2, J3";"PinHeader_1x06_P2.54mm_Vertical";2;"Conn_01x06_Pin";;;
+9;"J5";"USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A";1;"USB_C_Receptacle_USB2.0_16P";;;
+10;"R3, R4, R14, R15";"R_0603_1608Metric";4;"1k";;;
+11;"R10, R11, R12, R13";"R_0603_1608Metric";4;"10k";;;
+12;"U3";"SOT-223-3_TabPin2";1;"AMS1117-3.3";;;
+13;"U4";"ESP-12E";1;"ESP-12E";;;
+14;"U6";"SSOP-28_5.3x10.2mm_P0.65mm";1;"FT232RL";;;
